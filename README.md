@@ -29,6 +29,6 @@
 
 ### 📊 GitHub Analytics
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=T3nch11&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=T3nch11&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=T3nch11&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165em" src="https://streak-stats.demolab.com?user=T3nch11&theme=tokyonight&hide_border=true" />
 </div>
