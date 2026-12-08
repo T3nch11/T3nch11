@@ -37,6 +37,16 @@ I'm **Marius Angelo Enano** (also known online as **Kinchi**), a BS Information 
 
 ---
 
+### 🚀 Featured Projects
+
+| Project | Type | Stack | Highlights |
+| :--- | :--- | :--- | :--- |
+| **[kinchi-compute](https://github.com/T3nch11/kinchi-compute)** | Solo Build | HTML, CSS, JS | Modern web calculator PWA with dynamic themes & history export |
+| **[JavaLuxe](https://github.com/T3nch11/JavaLuxe)** | Team Project | Java | Collaborative Java application with custom OOP architecture |
+| **[Warehouse Inventory System](https://github.com/T3nch11/Warehouse-Inventory-Management-System)** | Team Project | Python | Team-built inventory tracking & stock management system |
+
+---
+
 ### 📊 GitHub Analytics
 <div align="center">
   <img height="165em" src="https://streak-stats.demolab.com?user=T3nch11&theme=tokyonight&hide_border=true" />
