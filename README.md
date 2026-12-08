@@ -10,7 +10,7 @@
 I'm **Marius Angelo Enano** (also known online as **Kinchi**), a BS Information Technology student specializing in Mobile & Internet Technology at **National University Fairview**. I bridge clean front-end developer with thoughtful UI/UX design to build practical web, mobile, and AI-assisted applications.
 
 - 🎓 **Education:** BSIT – Mobile & Internet Technology (NU Fairview)
-- 💻 **Focus Areas:** Full-Stack Web Development, Cross-Platform Mobile Apps, & UI/UX Prototyping
+- 💻 **Focus Areas:**Web Development, Cross-Platform Mobile Apps, & UI/UX Prototyping
 - 🚀 **Currently Building:** AI-powered web tools (`KINUOTE`, Lore & Worldbuilding Companion), React Native apps (`Sumanno PH`), and interactive web utilities (`kinchi-compute`)
 - 🎨 **Creative Side:** Designing dark-mode interfaces in Figma/Canva, indie game prototyping in Godot 4 & Roblox Studio, and writing original fantasy & slice-of-life web novels
 - 🎯 **Goal:** Growing into a full-stack software developer and UI/UX designer while exploring AI and data analytics
